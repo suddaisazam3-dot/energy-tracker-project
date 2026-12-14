@@ -1,7 +1,7 @@
 #include <iostream>
 #include <iomanip>
-#include "analysis.h"
-#include "input.h"
+#include "../include/analysis.h"
+#include "../include/input.h"
 using namespace std;
 
 double dailyCost(const Appliance *a) {
