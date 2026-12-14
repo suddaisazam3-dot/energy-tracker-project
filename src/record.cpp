@@ -1,7 +1,7 @@
 #include <iostream>
 #include <iomanip>
-#include "record.h"
-#include "input.h"
+#include "../include/record.h"
+#include "../include/input.h"
 using namespace std;
 
 void recordAppliances(Appliance list[], int &count) {
