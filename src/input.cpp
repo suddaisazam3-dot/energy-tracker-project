@@ -1,5 +1,5 @@
 #include <iostream>
-#include "input.h"
+#include "../include/input.h"
 using namespace std;
 
 double readNumber(const char *prompt, double low, double high) {
